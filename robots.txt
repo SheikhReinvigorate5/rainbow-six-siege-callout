@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sheikhreinvigorate5.github.io/rainbow-six-siege-callout/sitemap.xml

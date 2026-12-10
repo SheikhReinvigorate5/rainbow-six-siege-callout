@@ -1,0 +1,16 @@
+rainbow-six
+rainbow-six-windows
+rainbow-six-offline
+rainbow-six-tool
+rainbow-six-siege
+map-knowledge
+r6-tools
+rainbow-six-save-editor
+rainbow-six-config-editor
+rainbow-six-profile-manager
+rainbow-six-siege-callout-save-manager
+rainbow-six-siege-callout-save
+r6-siege-callout-companion
+rainbow-six-map-flashcards
+rainbow-six-exam-mode
+rainbow-six-progress
